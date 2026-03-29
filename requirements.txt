@@ -1,0 +1,16 @@
+streamlit
+streamlit-webrtc
+openai
+langchain-core
+langchain-openai
+python-dotenv
+pydantic
+av
+plotly
+reportlab
+pandas
+tavily-python
+python-pptx
+openpyxl
+python-docx
+numpy
